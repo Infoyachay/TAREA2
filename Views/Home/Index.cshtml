@@ -1,0 +1,13 @@
+﻿@model List<tarea2_brandon.Models.Categoria>
+
+<h2>Categorías de Películas</h2>
+<ul>
+@foreach (var categoria in Model)
+{
+    <li>
+        <a asp-action="PeliculasPorCategoria" asp-route-id="@categoria.Id">@categoria.Nombre</a>
+    </li>
+}
+</ul>
+
+<a asp-action="AgregarDeseada">¿Deseas agregar una película?</a>
